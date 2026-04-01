@@ -1,0 +1,41 @@
+# Ask, Agent, Plan
+
+## Ask
+- User: "can you give me some popular blog topics i can writ about? and give me a smaple with 5 different topics"
+
+## Agent
+- Provide 5 popular blog topic ideas
+- Provide sample outlines/structure for each topic
+- Keep it short, actionable, easy to copy into blog writing workflow
+
+## Plan
+1. Generate 5 blog topic ideas
+2. Write one sample title and outline for each topic
+3. Add a short actionable tip for publishing quickly
+4. Save result in this file as record of plan and output
+
+## Output
+1. AI in everyday work
+   - Title: "How I Use AI to Cut My Project Time in Half"
+   - Hook: 3 tools + one workflow
+   - Structure: Problem / tool / result / next step
+   - CTA: "Try one automation tomorrow"
+
+2. Personal productivity hacks
+   - Title: "5 Tiny Habit Changes That Fixed My Focus"
+   - Components: sleep window, 25-min sprint, digital sunset, single-task mode, weekly review
+
+3. Mental health and wellness habits
+   - Title: "The 10-Minute Daily Reset to Reduce Stress"
+   - Sections: breathing, movement, gratitude, off-switch
+
+4. Micro business side hustles
+   - Title: "Building a $1k/Month Nano Store with AI SEO"
+   - Blocks: niche selection, product idea, landing page, micro ads
+
+5. Tech learning paths
+   - Title: "My 90-Day Webdev Roadmap (No Prior Code Experience)"
+   - Phases: fundamentals, project, portfolio, mentor feedback
+
+### Extra Tip
+- Publish fast: a short, helpful post beats waiting for perfection.
